@@ -79,4 +79,4 @@ ros2 launch ohm_reinforcement_learning rl.launch.py world:=rooms
 
 > **✅ Checkpoint**
 >
-> The table drives the robot with ROS as it did in the training. A state built from what the robot sees, not from where it is, carries over to another hall.
+> table 4 is filled in for both halls.

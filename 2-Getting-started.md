@@ -48,6 +48,6 @@ python3 check.py 0.2
 python3 hint.py 0.2
 ```
 
-`python3 hint.py` alone shows the hints you have opened. Try on your own first: the hints notice when you ask too early.
+`python3 hint.py` alone shows the hints you have opened. The first hint of a block opens at once, the next one only after a try of your own (the `raise` line is gone) and five minutes after the previous one.
 
 **Terminals.** Tasks 0 to 2 need one terminal in the folder `ohm-reinforcement-learning`. Tasks 3 and 4 need two more, sourced: the simulator and the monitor in terminal 1, the robot in terminal 2.

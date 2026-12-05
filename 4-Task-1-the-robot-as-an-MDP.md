@@ -62,7 +62,7 @@ s = 9\,d_\text{left} + 3\,d_\text{front} + d_\text{right}, \qquad d \in \{0 \tex
 | 1, 2 | arc left, arc right | 0.25 | $`\pm0.8`$ | 0 |
 | 3, 4 | turn left, turn right | 0 | $`\pm1.5`$ | $`-0.1`$ |
 
-**Reward.** A crash, any touch of a wall or a pillar, costs $`-10`$ and ends the episode. Otherwise the table above: driving ahead pays, turning on the spot costs. This is the only place where you say what you want.
+**Reward.** A crash, any touch of a wall or a pillar, costs $`-10`$ and ends the episode. Otherwise the table above: driving ahead pays, turning on the spot costs.
 
 > ✏️ **STUDENT 1.3** &nbsp; 📄 [`student/robot_mdp.py`, lines 75–78](https://github.com/christianpfitzner/ohm-reinforcement-learning/blob/master/student/robot_mdp.py#L75-L78) &nbsp; 💡 `python3 hint.py 1.3`
 >
@@ -85,4 +85,4 @@ s = 9\,d_\text{left} + 3\,d_\text{front} + d_\text{right}, \qquad d \in \{0 \tex
 
 > **✅ Checkpoint**
 >
-> `python3 check.py 1` passes. 27 states $`\times`$ 5 actions: the table has 135 entries, and the robot will fill them in by driving.
+> `python3 check.py 1` passes.

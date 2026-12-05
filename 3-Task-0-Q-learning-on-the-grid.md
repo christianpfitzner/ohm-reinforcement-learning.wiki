@@ -81,4 +81,4 @@ The worked example of the script is the first test: $`Q(s, a) = 4.0`$, $`r = -0.
 
 > **✅ Checkpoint**
 >
-> `python3 check.py 0` passes. Q-learning finds the values of the best path from rewards alone, without a model of the grid.
+> `python3 check.py 0` passes and table 2 is filled in.

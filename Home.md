@@ -4,7 +4,7 @@
 
 # Reinforcement learning
 
-*Nobody tells the robot how to drive: it learns it from rewards*
+*Tabular Q-learning on the grid of the script and for the robot in the simulator*
 
 |  |  |  |  |
 |---|---|---|---|
@@ -13,11 +13,11 @@
 
 ## 1 Overview
 
-In lab 5 you wrote down how the robot avoids a wall. Here nobody writes it down. The robot tries, crashes, and learns from a number, the reward, which of its actions pay off in which situation. The method is the Q-learning of the script: a table with one value per state and action, improved after every step.
+In lab 5 you wrote the rule that keeps the robot off the walls. Here the robot learns it: after every action it gets a number, the reward, and learns from it which action pays off in which state. The method is the Q-learning of the script: a table with one value per state and action, updated after every step.
 
 - **Task 0**, the grid of the script: Q-learning on 20 cells, no robot. You watch the values spread from the goal.
 - **Task 1**, the robot as a Markov decision process: what it sees (27 states from the laser scan), what it can do (5 actions), what it is told (the reward).
-- **Task 2**, training: the robot learns in the course ([fig. 1](#1-overview)), in the simulator without a window, about 200 times faster than real time. Two minutes are some hours of driving.
+- **Task 2**, training: the robot learns in the course ([fig. 1](#1-overview)), in the simulator without a window, about 200 times faster than real time: 600 episodes in one to two minutes.
 - **Task 3**, the table drives: with ROS, in the simulator window, first in the course, then in the hall of lab 5, which the robot has never seen.
 - **Task 4**, a goal: the direction to the goal becomes part of the state, and the reward pays for getting there. The robot learns to drive a round of goals through the course.
 

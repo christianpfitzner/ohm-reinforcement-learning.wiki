@@ -55,4 +55,4 @@ python3 student/train.py --reward alive --name alive
 
 - What does the robot do? Is that what the reward asked for?
 - Why is this the best way to collect $`+0.1`$ per step? Which action keeps the robot away from every wall?
-- The script calls this the hard part of RL: the reward is the only thing the robot knows about your intention. Find another reward for this robot that looks right but is not.
+- The script lists this under reward design: a poorly shaped reward leads to *reward hacking*, the policy exploits the reward instead of solving the task. Find another reward for this robot that looks right but is not.

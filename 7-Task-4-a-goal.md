@@ -14,7 +14,7 @@
 > ros2 run ohm_reinforcement_learning drive_node.py --ros-args -p task:=goal
 > ```
 
-So far the robot drives anywhere, as long as it touches nothing. Now it is to get somewhere. Two things change.
+Now the robot is to reach a goal. Two things change: the state and the reward.
 
 **The state** gets one more digit: where the goal lies, seen from the robot. The angle $`\beta`$ between the heading and the direction to the goal falls into one of five sectors: *ahead* ($`|\beta| \le 20^\circ`$), *left* or *right* (up to $`90^\circ`$), *behind left* or *behind right*. The state of the scan times 5 plus the sector: $`27 \cdot 5 = 135`$ states.
 
@@ -41,7 +41,7 @@ $`\mathrm{wrap}`$ brings the angle into $`(-\pi, \pi]`$: without it, $`350^\circ
 >
 > </details>
 
-**The reward.** The goal pays $`+10`$ and ends the episode, a crash costs $`-10`$ as before. On the way, a reward only at the goal would be found by chance and rarely: the robot is also paid for every step that brings it nearer. `potential(pose, goal)` (given) says how good a pose is for the goal,
+**The reward.** The goal pays $`+10`$ and ends the episode, a crash costs $`-10`$ as before. A reward only at the goal is *sparse*: the robot would find it by chance, and rarely. So it is also paid for every step that brings it nearer, a *dense* reward. `potential(pose, goal)` (given) says how good a pose is for the goal,
 
 ```math
 \Phi = -2 \cdot d + 1 \cdot \cos\beta ,
@@ -144,4 +144,4 @@ ros2 run ohm_reinforcement_learning drive_node.py --ros-args -p task:=goal -p go
 
 > **✅ Checkpoint**
 >
-> `python3 check.py 4` passes and the robot drives the round. It learned to go somewhere with a table of 135 states. What it cannot learn this way is a plan: a goal behind a wall needs a map, as in lab 5.
+> `python3 check.py 4` passes and table 5 is filled in.

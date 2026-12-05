@@ -10,7 +10,7 @@
 
 The robot learns without a window and without ROS: `env.Hall` steps the engine of the simulator, the same walls and the same physics, as fast as the computer can. An episode starts at a random free pose in the course and ends with a crash or after 250 actions (50 s). $`\varepsilon`$ falls from 1 (only random actions) to 0.05 over the first half of the 600 episodes, then stays. $`\alpha = 0.2`$, $`\gamma = 0.9`$.
 
-One step of the robot is the loop of task 0, written out: choose, drive, be told, look, learn, go on.
+One step of the robot is one step of `train` in `gridworld.py`, with `hall.step` in place of `grid.step` and the state from your `state`.
 
 > ✏️ **STUDENT 2.1** &nbsp; 📄 [`student/train.py`, lines 53–57](https://github.com/christianpfitzner/ohm-reinforcement-learning/blob/master/student/train.py#L53-L57) &nbsp; 💡 `python3 hint.py 2.1`
 >
@@ -78,4 +78,4 @@ python3 student/train.py --gamma 0.5 --name gamma05
 
 > **✅ Checkpoint**
 >
-> `python3 check.py 2` passes, and the test of your table crashes in at most a few of 20 drives. Nobody wrote a rule like “turn when the front is near”. The robot found it in the rewards.
+> `python3 check.py 2` passes, table 3 is filled in, and the test of the default run crashes in at most 3 of 20 drives. More: train again with `--seed 2`.
