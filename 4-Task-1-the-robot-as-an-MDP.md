@@ -1,4 +1,4 @@
-⏱ 40 min
+⏱ 30 min
 
 > **▶ Running**
 >
@@ -22,7 +22,7 @@ s = 9\,d_\text{left} + 3\,d_\text{front} + d_\text{right}, \qquad d \in \{0 \tex
 
 *Figure 3: The robot from above, ahead to the right. Three sectors of the scan, each split at 0.35 m and 0.7 m. Behind the robot and at its sides (beyond $`\pm80^\circ`$) it sees nothing that counts.*
 
-> ✏️ **STUDENT 1.1** &nbsp; 📄 [`student/robot_mdp.py`, lines 36–40](https://github.com/christianpfitzner/ohm-reinforcement-learning/blob/master/student/robot_mdp.py#L36-L40) &nbsp; 💡 `python3 hint.py 1.1`
+> ✏️ **STUDENT 1.1** &nbsp; 📄 [`student/robot_mdp.py`, lines 50–54](https://github.com/christianpfitzner/ohm-reinforcement-learning/blob/master/student/robot_mdp.py#L50-L54) &nbsp; 💡 `python3 hint.py 1.1`
 >
 > `robot_mdp.py`, `sector_distances(angles, ranges)`: for every sector of `SECTORS` the smallest range of the beams with $`\text{lo} \le \phi \le \text{hi}`$.
 >
@@ -38,7 +38,7 @@ s = 9\,d_\text{left} + 3\,d_\text{front} + d_\text{right}, \qquad d \in \{0 \tex
 >
 > </details>
 
-> ✏️ **STUDENT 1.2** &nbsp; 📄 [`student/robot_mdp.py`, lines 50–54](https://github.com/christianpfitzner/ohm-reinforcement-learning/blob/master/student/robot_mdp.py#L50-L54) &nbsp; 💡 `python3 hint.py 1.2`
+> ✏️ **STUDENT 1.2** &nbsp; 📄 [`student/robot_mdp.py`, lines 64–68](https://github.com/christianpfitzner/ohm-reinforcement-learning/blob/master/student/robot_mdp.py#L64-L68) &nbsp; 💡 `python3 hint.py 1.2`
 >
 > `robot_mdp.py`, `state(angles, ranges)`: the digit of each distance with `BINS`, then $`s = 9\,d_\text{left} + 3\,d_\text{front} + d_\text{right}`$.
 >
@@ -64,7 +64,7 @@ s = 9\,d_\text{left} + 3\,d_\text{front} + d_\text{right}, \qquad d \in \{0 \tex
 
 **Reward.** A crash, any touch of a wall or a pillar, costs $`-10`$ and ends the episode. Otherwise the table above: driving ahead pays, turning on the spot costs. This is the only place where you say what you want.
 
-> ✏️ **STUDENT 1.3** &nbsp; 📄 [`student/robot_mdp.py`, lines 61–64](https://github.com/christianpfitzner/ohm-reinforcement-learning/blob/master/student/robot_mdp.py#L61-L64) &nbsp; 💡 `python3 hint.py 1.3`
+> ✏️ **STUDENT 1.3** &nbsp; 📄 [`student/robot_mdp.py`, lines 75–78](https://github.com/christianpfitzner/ohm-reinforcement-learning/blob/master/student/robot_mdp.py#L75-L78) &nbsp; 💡 `python3 hint.py 1.3`
 >
 > `robot_mdp.py`, `reward(action, crashed)`: `CRASH` for a crash, else `AHEAD`, `ARC` or `TURN` by the kind of action.
 >

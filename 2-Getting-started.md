@@ -22,7 +22,7 @@ source install/setup.bash
 
 You do not need to build again after a change to your code.
 
-**Your files.** `student/gridworld.py` (task 0), `student/robot_mdp.py` (task 1) and `student/train.py` (task 2). You write only the few lines in the middle, marked
+**Your files.** `student/gridworld.py` (task 0), `student/robot_mdp.py` (tasks 1 and 4) and `student/train.py` (task 2). You write only the few lines in the middle, marked
 
 ```python
 # the TD target: r + gamma * the largest Q of s_next, ...
@@ -50,4 +50,4 @@ python3 hint.py 0.2
 
 `python3 hint.py` alone shows the hints you have opened. Try on your own first: the hints notice when you ask too early.
 
-**Terminals.** Tasks 0 to 2 need one terminal in the folder `ohm-reinforcement-learning`. Task 3 needs two more, sourced: the simulator and the monitor in terminal 1, the robot in terminal 2.
+**Terminals.** Tasks 0 to 2 need one terminal in the folder `ohm-reinforcement-learning`. Tasks 3 and 4 need two more, sourced: the simulator and the monitor in terminal 1, the robot in terminal 2.

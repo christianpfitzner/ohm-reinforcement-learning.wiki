@@ -16,7 +16,7 @@
 
 The reward of task 1 says two things: do not crash, and drive ahead. A reward that only says “stay alive” looks as good: $`+0.1`$ for every step without a crash, $`-10`$ for a crash, whatever the action.
 
-> ✏️ **STUDENT Z.1** &nbsp; 📄 [`student/robot_mdp.py`, lines 69–72](https://github.com/christianpfitzner/ohm-reinforcement-learning/blob/master/student/robot_mdp.py#L69-L72) &nbsp; 💡 `python3 hint.py Z.1`
+> ✏️ **STUDENT Z.1** &nbsp; 📄 [`student/robot_mdp.py`, lines 83–86](https://github.com/christianpfitzner/ohm-reinforcement-learning/blob/master/student/robot_mdp.py#L83-L86) &nbsp; 💡 `python3 hint.py Z.1`
 >
 > `robot_mdp.py`, `reward_alive(action, crashed)`: `CRASH` for a crash, else `ALIVE`.
 >

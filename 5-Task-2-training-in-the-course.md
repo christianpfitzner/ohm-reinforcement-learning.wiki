@@ -1,4 +1,4 @@
-⏱ 45 min
+⏱ 35 min
 
 > **▶ Running**
 >
@@ -12,7 +12,7 @@ The robot learns without a window and without ROS: `env.Hall` steps the engine o
 
 One step of the robot is the loop of task 0, written out: choose, drive, be told, look, learn, go on.
 
-> ✏️ **STUDENT 2.1** &nbsp; 📄 [`student/train.py`, lines 50–54](https://github.com/christianpfitzner/ohm-reinforcement-learning/blob/master/student/train.py#L50-L54) &nbsp; 💡 `python3 hint.py 2.1`
+> ✏️ **STUDENT 2.1** &nbsp; 📄 [`student/train.py`, lines 53–57](https://github.com/christianpfitzner/ohm-reinforcement-learning/blob/master/student/train.py#L53-L57) &nbsp; 💡 `python3 hint.py 2.1`
 >
 > `train.py`, `run_episode(...)`: the action `a` with your `epsilon_greedy`; drive it with `hall.step(vx, omega)`; the reward with `reward_fn`; the new state with your `state`; `td_update` (`done` is the crash); then `s = s_next`.
 >
@@ -40,18 +40,18 @@ Run it. It takes one or two minutes, prints every 50 episodes, then drives 20 ti
 >
 > ```text
 > Q-learning in the course: 600 episodes of at most 50 s, alpha 0.2, gamma 0.9, reward default
-> episode   50 | return   -7.3 |   14 s | crashes  50 of 50 | epsilon 0.84 |    3 s
+> episode   50 | return   -7.3 |   14 s | crashes  50 of 50 | epsilon 0.84 |    2 s
 > episode  100 | return   -6.1 |   10 s | crashes  50 of 50 | epsilon 0.67 |    4 s
-> episode  150 | return   -2.6 |   14 s | crashes  48 of 50 | epsilon 0.50 |    7 s
-> episode  200 | return    2.1 |   17 s | crashes  48 of 50 | epsilon 0.34 |   10 s
+> episode  150 | return   -2.6 |   14 s | crashes  48 of 50 | epsilon 0.50 |    6 s
+> episode  200 | return    2.1 |   17 s | crashes  48 of 50 | epsilon 0.34 |    9 s
 > episode  250 | return   25.9 |   35 s | crashes  25 of 50 | epsilon 0.17 |   15 s
-> episode  300 | return   46.2 |   44 s | crashes   9 of 50 | epsilon 0.05 |   23 s
-> episode  350 | return   55.1 |   48 s | crashes   3 of 50 | epsilon 0.05 |   31 s
-> episode  400 | return   52.4 |   48 s | crashes   6 of 50 | epsilon 0.05 |   39 s
-> episode  450 | return   56.7 |   50 s | crashes   4 of 50 | epsilon 0.05 |   47 s
-> episode  500 | return   44.3 |   42 s | crashes  12 of 50 | epsilon 0.05 |   54 s
-> episode  550 | return   45.6 |   43 s | crashes  11 of 50 | epsilon 0.05 |   61 s
-> episode  600 | return   41.1 |   41 s | crashes  17 of 50 | epsilon 0.05 |   68 s
+> episode  300 | return   46.2 |   44 s | crashes   9 of 50 | epsilon 0.05 |   22 s
+> episode  350 | return   55.1 |   48 s | crashes   3 of 50 | epsilon 0.05 |   30 s
+> episode  400 | return   52.4 |   48 s | crashes   6 of 50 | epsilon 0.05 |   38 s
+> episode  450 | return   56.7 |   50 s | crashes   4 of 50 | epsilon 0.05 |   46 s
+> episode  500 | return   44.3 |   42 s | crashes  12 of 50 | epsilon 0.05 |   53 s
+> episode  550 | return   45.6 |   43 s | crashes  11 of 50 | epsilon 0.05 |   60 s
+> episode  600 | return   41.1 |   41 s | crashes  17 of 50 | epsilon 0.05 |   66 s
 > test without exploration: 2 crashes in 20 drives of 60 s, 17.8 m per drive
 > ```
 

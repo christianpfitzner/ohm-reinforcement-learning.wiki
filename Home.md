@@ -19,6 +19,7 @@ In lab 5 you wrote down how the robot avoids a wall. Here nobody writes it down.
 - **Task 1**, the robot as a Markov decision process: what it sees (27 states from the laser scan), what it can do (5 actions), what it is told (the reward).
 - **Task 2**, training: the robot learns in the course ([fig. 1](#1-overview)), in the simulator without a window, about 200 times faster than real time. Two minutes are some hours of driving.
 - **Task 3**, the table drives: with ROS, in the simulator window, first in the course, then in the hall of lab 5, which the robot has never seen.
+- **Task 4**, a goal: the direction to the goal becomes part of the state, and the reward pays for getting there. The robot learns to drive a round of goals through the course.
 
 <img src="images/course.png" alt="course">
 
@@ -29,12 +30,13 @@ In lab 5 you wrote down how the robot avoids a wall. Here nobody writes it down.
 | min | task | done when |
 |---|---|---|
 | 0–10 | Getting started | the grid runs |
-| 10–45 | [section 3](3-Task-0-Q-learning-on-the-grid) The grid | [table 2](3-Task-0-Q-learning-on-the-grid) is filled in |
-| 45–85 | [section 4](4-Task-1-the-robot-as-an-MDP) The robot as an MDP | `python3 check.py 1` passes |
-| 85–95 | break |   |
-| 95–140 | [section 5](5-Task-2-training-in-the-course) Training | [table 3](5-Task-2-training-in-the-course) is filled in |
-| 140–170 | [section 6](6-Task-3-the-table-drives) The table drives | [table 4](6-Task-3-the-table-drives) is filled in |
-| 170–180 | [section 7](7-Extra-task-reward-hacking) Extra task: reward hacking | if time is left |
+| 10–40 | [section 3](3-Task-0-Q-learning-on-the-grid) The grid | [table 2](3-Task-0-Q-learning-on-the-grid) is filled in |
+| 40–70 | [section 4](4-Task-1-the-robot-as-an-MDP) The robot as an MDP | `python3 check.py 1` passes |
+| 70–80 | break |   |
+| 80–115 | [section 5](5-Task-2-training-in-the-course) Training | [table 3](5-Task-2-training-in-the-course) is filled in |
+| 115–140 | [section 6](6-Task-3-the-table-drives) The table drives | [table 4](6-Task-3-the-table-drives) is filled in |
+| 140–180 | [section 7](7-Task-4-a-goal) A goal | [table 5](7-Task-4-a-goal) is filled in |
+|   | [section 8](8-Extra-task-reward-hacking) Extra task: reward hacking | if time is left |
 
 **Notation** as in the script. In the code the names are short:
 

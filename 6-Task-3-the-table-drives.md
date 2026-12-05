@@ -1,4 +1,4 @@
-⏱ 30 min
+⏱ 25 min
 
 > **▶ Running**
 >
@@ -75,7 +75,7 @@ ros2 launch ohm_reinforcement_learning rl.launch.py world:=rooms
 - Why does a table learned in the course drive in a hall it has never seen? What would have to be in the state for that to fail?
 - Compare with the reactive navigation of lab 5. What does each of the two know about the hall, and who wrote the rule that keeps the robot off the walls?
 - In the figure the robot gets stuck turning next to a pillar. Which state does it see there, and why does turning not change it?
-- The robot drives, but it goes nowhere in particular. What would the state and the reward need so that it drives to a goal?
+- The robot drives, but it goes nowhere in particular. What would the state and the reward need so that it drives to a goal? Task 4 does it.
 
 > **✅ Checkpoint**
 >
